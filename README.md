@@ -12,3 +12,6 @@ This project analyzes sales, profit, and customer performance using the Supersto
 - Power BI
 - DAX
 - Power Query
+
+### Dataset
+Superstore (sample retail dataset)
